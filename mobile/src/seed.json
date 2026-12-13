@@ -1,0 +1,863 @@
+{
+  "items": [
+    {
+      "id": "popper-falsification",
+      "chapter": 3,
+      "type": "Philosophy",
+      "title": "Karl Popper: The Problem of Demarcation",
+      "author": "Stanford Encyclopedia of Philosophy",
+      "source": "Stanford Encyclopedia of Philosophy · Section 3",
+      "date": "Reference text",
+      "minutes": 12,
+      "level": "C1",
+      "url": "https://plato.stanford.edu/entries/popper/#ProbDema",
+      "summary": "Explore the scientific status of an idea by examining what could falsify it, not merely what seems to support it.",
+      "reason": "Challenge your hypotheses, recognise confirmation bias and design stronger tests for automation projects.",
+      "task": "Turn the claim AI always increases employee productivity into a testable hypothesis. What evidence would change your mind? Explain why a single measurement might be inadequate.",
+      "reading": "Original study note (not a quotation): Popper argued that a scientific claim should be open to refutation. Supporting examples cannot conclusively prove a universal statement, while a valid counterexample can challenge it logically. In practice, observations can also contain errors, so researchers must scrutinise the evidence. The value of a hypothesis lies partly in the possibility of testing it against outcomes that would count against it.",
+      "terms": [
+        {
+          "term": "refutation",
+          "meaning": "Çürütme",
+          "example": "A good hypothesis must allow for refutation.",
+          "definition": {
+            "part": "noun",
+            "en": "The act of showing that a claim or argument is false or unsupported.",
+            "tr": "Bir iddia veya argümanın yanlış olduğunu ya da kanıtlarla desteklenmediğini ortaya koyma eylemidir.",
+            "examples": [
+              "A hypothesis must allow for refutation.",
+              "The experiment produced a possible refutation of the claim."
+            ],
+            "usage": "refutation of a claim; refute a hypothesis"
+          }
+        },
+        {
+          "term": "counterexample",
+          "meaning": "Karşı örnek",
+          "example": "One counterexample can challenge a universal claim.",
+          "definition": {
+            "part": "noun",
+            "en": "An example that shows that a general statement cannot be true in every case.",
+            "tr": "Genel bir kuralın her durumda geçerli olmadığını gösteren somut bir karşı örnektir.",
+            "examples": [
+              "One counterexample can challenge a universal claim.",
+              "We looked for a counterexample to the proposed rule."
+            ],
+            "usage": "provide a counterexample; counterexample to"
+          }
+        },
+        {
+          "term": "scrutinise",
+          "meaning": "Titizlikle incelemek",
+          "example": "We should scrutinise the evidence before changing the process.",
+          "definition": {
+            "part": "verb",
+            "en": "To examine something very carefully in order to check details, accuracy or weaknesses.",
+            "tr": "Ayrıntıları, doğruluğu veya zayıf noktaları görmek için bir şeyi dikkatle ve eleştirel biçimde incelemektir.",
+            "examples": [
+              "We should scrutinise the evidence before changing the process.",
+              "Auditors scrutinise the financial records."
+            ],
+            "usage": "scrutinise evidence; scrutinize is the US spelling"
+          }
+        }
+      ],
+      "created": "2026-12-13"
+    },
+    {
+      "id": "hayek-knowledge",
+      "chapter": 2,
+      "type": "Classic article",
+      "title": "The Use of Knowledge in Society",
+      "author": "Friedrich A. Hayek",
+      "source": "American Economic Review · Econlib",
+      "date": "September 1945",
+      "minutes": 15,
+      "level": "C1",
+      "url": "https://www.econlib.org/library/Essays/hykKnw.html",
+      "summary": "The central economic challenge is not only distributing resources, but coordinating knowledge scattered among individuals.",
+      "reason": "Compare central planning with local decision-making by asking who holds timely information in a logistics operation.",
+      "task": "Identify three facts that a central dispatch planner might not know. Compare a price mechanism with an internal corporate decision mechanism. Read sections I–II.",
+      "reading": "Original study note (not a quotation): A central planner cannot possess every piece of information held by individuals. People often have local knowledge about changing conditions, resources and needs. Prices can communicate some of this information and coordinate decisions without a single person knowing the entire system. The important question is not only how to allocate known resources, but how to use dispersed knowledge.",
+      "terms": [
+        {
+          "term": "dispersed knowledge",
+          "meaning": "Dağınık bilgi",
+          "example": "The supply chain contains dispersed knowledge.",
+          "definition": {
+            "part": "noun phrase",
+            "en": "Information held separately by different people rather than by one central decision-maker.",
+            "tr": "Tek bir merkezde toplanmayan, farklı kişilerin yerel deneyim ve koşullarına dağılmış bilgiler.",
+            "examples": [
+              "The supply chain contains dispersed knowledge.",
+              "Managers must account for dispersed knowledge."
+            ],
+            "usage": "dispersed knowledge; local knowledge"
+          }
+        },
+        {
+          "term": "scarcity",
+          "meaning": "Kıtlık",
+          "example": "Scarcity forces decision-makers to make trade-offs.",
+          "definition": {
+            "part": "noun",
+            "en": "A situation in which available resources are insufficient to satisfy every possible need.",
+            "tr": "Kaynakların bütün ihtiyaçları karşılamaya yetmediği ve dolayısıyla seçim yapılmasını gerektirdiği durumdur.",
+            "examples": [
+              "Scarcity forces firms to make trade-offs.",
+              "Water scarcity affects production in some regions."
+            ],
+            "usage": "resource scarcity; scarcity of time"
+          }
+        },
+        {
+          "term": "allocate",
+          "meaning": "Tahsis etmek",
+          "example": "We need to allocate limited capacity efficiently.",
+          "definition": {
+            "part": "verb",
+            "en": "To assign or distribute something for a particular purpose.",
+            "tr": "Bir kaynağı belirli bir amaç, kişi veya faaliyet için ayırmak ve tahsis etmek.",
+            "examples": [
+              "We need to allocate capacity efficiently.",
+              "The company allocates more resources to urgent shipments."
+            ],
+            "usage": "allocate something to/for a purpose"
+          }
+        }
+      ],
+      "created": "2026-12-13"
+    },
+    {
+      "id": "oecd-ai",
+      "chapter": 1,
+      "type": "Research",
+      "title": "Adopting Artificial Intelligence: From technological promise to economic gains",
+      "author": "OECD",
+      "source": "OECD Economic Outlook, Vol. 2026 Issue 2",
+      "date": "December 2026",
+      "minutes": 15,
+      "level": "B2–C1",
+      "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html",
+      "summary": "Why do task-level AI productivity improvements not immediately translate into economic gains for firms or countries?",
+      "reason": "Evaluate automation through system-wide output and workflow redesign, not only hours saved.",
+      "task": "Consider an export process. If document preparation time is halved but approval capacity stays constant, how does total output change? Propose three measures and explain your answer in English for 90 seconds.",
+      "reading": "Original study note (not a quotation): Artificial intelligence can improve performance on individual tasks without immediately increasing overall productivity. Organisations need to redesign workflows, train staff and invest in complementary assets. These adjustments may create costs before measurable benefits emerge. A task-level improvement is therefore not sufficient evidence of a system-wide productivity gain. An engineer should examine whether the improvement removes a bottleneck, changes resource allocation or increases throughput.",
+      "terms": [
+        {
+          "term": "throughput",
+          "meaning": "Bir sistemin birim zamanda tamamladığı çıktı",
+          "example": "Improving the bottleneck increases throughput.",
+          "definition": {
+            "part": "noun",
+            "en": "The amount of work, goods or information a system completes within a given period.",
+            "tr": "Bir sistemin belli bir süre içinde başarıyla tamamladığı iş veya ürettiği çıktı miktarı; sistemin hızını ölçer.",
+            "examples": [
+              "Improving the bottleneck increases throughput.",
+              "The terminal handles a throughput of 60 vehicles per day."
+            ],
+            "usage": "increase throughput; throughput rate; distinguish from capacity"
+          }
+        },
+        {
+          "term": "complementary assets",
+          "meaning": "Tamamlayıcı varlıklar ve yetkinlikler",
+          "example": "AI adoption requires complementary assets such as data and skills.",
+          "definition": {
+            "part": "noun phrase",
+            "en": "Resources or capabilities that help another investment or technology create value.",
+            "tr": "Bir teknoloji veya yatırımın değer üretmesini sağlayan destekleyici kaynaklar ve yetkinliklerdir.",
+            "examples": [
+              "AI requires complementary assets such as reliable data.",
+              "Staff training is a complementary asset."
+            ],
+            "usage": "complementary assets; complementary investments"
+          }
+        },
+        {
+          "term": "resource allocation",
+          "meaning": "Kaynak tahsisi",
+          "example": "Better resource allocation can reduce delays.",
+          "definition": {
+            "part": "noun phrase",
+            "en": "The process of deciding how available resources should be distributed among competing needs.",
+            "tr": "Sınırlı zaman, para, insan gücü veya ekipmanın farklı ihtiyaçlar arasında nasıl paylaştırılacağına karar verme sürecidir.",
+            "examples": [
+              "Resource allocation affects delivery performance.",
+              "Better resource allocation can reduce delays."
+            ],
+            "usage": "efficient resource allocation; allocate resources"
+          }
+        }
+      ],
+      "created": "2026-12-13"
+    },
+    {
+      "id": "mit-transportation-queues-2002",
+      "chapter": 1,
+      "type": "Open course PDF",
+      "title": "Transportation Flow Systems — Lecture 8: Queues",
+      "author": "MIT OpenCourseWare",
+      "source": "MIT 1.225J · Transportation Flow Systems",
+      "date": "26 November 2002",
+      "minutes": 12,
+      "level": "B2–C1",
+      "url": "https://www.ocw.mit.edu/courses/1-225j-transportation-flow-systems-fall-2002/55cc67c8b32d96052f72a4a7ead51393_lec8queues.pdf#page=6",
+      "summary": "Explore how Little’s Law relates the average work in a system, the arrival rate and flow time.",
+      "reason": "Use the same mathematical framework to evaluate export documentation queues, vehicle waiting times and capacity planning.",
+      "task": "Read the section on Little’s Law and the related equations. A stable process completes an average of eight vehicles per hour and each vehicle spends three hours in the system. Calculate the average number of vehicles in the system and explain the result in English for 90 seconds.",
+      "reading": "Original study note: In a stable flow system, the long-run average number of items in the system equals the average arrival rate multiplied by the average time an item spends in the system. This relationship, called Little's Law, connects work in progress, throughput and flow time. It does not by itself identify the bottleneck or predict variability. The system boundaries and units must be consistent.",
+      "terms": [
+        {
+          "term": "work in progress",
+          "meaning": "Sistem içinde işlemde veya beklemede olan iş",
+          "example": "Reducing flow time can reduce work in progress at a fixed throughput."
+        },
+        {
+          "term": "arrival rate",
+          "meaning": "Birim zamanda sisteme giren iş sayısı",
+          "example": "The arrival rate is eight vehicles per hour."
+        },
+        {
+          "term": "system boundaries",
+          "meaning": "Sisteme dahil olan süreçlerin sınırları",
+          "example": "Define the system boundaries before applying Little's Law."
+        }
+      ],
+      "created": "2026-12-13"
+    }
+  ],
+  "modules": [
+    {
+      "id": "grammar-contrast-01",
+      "category": "Grammar",
+      "title": "Contrast & concession",
+      "level": "B2–C1",
+      "minutes": 12,
+      "created": "2026-12-13",
+      "lesson": "Although / even though + subject + verb introduces a contrast with an expected outcome. Despite / in spite of + noun or -ing expresses the same relationship with different syntax. However links independent ideas. Whereas compares two situations. In English articles, identify the logical relationship between ideas before translating the connector.",
+      "examples": [
+        "Although demand increased, throughput remained stable.",
+        "Despite rising demand, throughput remained stable.",
+        "Demand increased; however, throughput remained stable.",
+        "Whereas road transport is flexible, rail transport can offer greater capacity."
+      ],
+      "questions": [
+        {
+          "prompt": "___ the vessel arrived late, we met the delivery deadline.",
+          "options": [
+            "Despite",
+            "Although",
+            "Because of",
+            "In spite of"
+          ],
+          "correct": 1,
+          "why": "Although introduces a complete clause: the vessel arrived late has a subject and verb."
+        },
+        {
+          "prompt": "___ the delay, we met the deadline.",
+          "options": [
+            "Although",
+            "Even though",
+            "Despite",
+            "While"
+          ],
+          "correct": 2,
+          "why": "Despite takes a noun phrase; the delay is a noun phrase."
+        },
+        {
+          "prompt": "Demand rose; ___, output remained unchanged.",
+          "options": [
+            "however",
+            "despite",
+            "although",
+            "whereas of"
+          ],
+          "correct": 0,
+          "why": "However connects an independent sentence to a contrasting preceding idea."
+        },
+        {
+          "prompt": "Which sentence is correct?",
+          "options": [
+            "Despite it was expensive, we bought it.",
+            "Despite its high cost, we bought it.",
+            "Despite of its high cost, we bought it.",
+            "Although its high cost, we bought it."
+          ],
+          "correct": 1,
+          "why": "Despite takes a noun phrase. Despite of is incorrect."
+        },
+        {
+          "prompt": "___ the new system is faster, the old one is cheaper.",
+          "options": [
+            "Whereas",
+            "Because of",
+            "Despite",
+            "In spite of"
+          ],
+          "correct": 0,
+          "why": "Whereas directly contrasts two features."
+        },
+        {
+          "prompt": "In spite of ___ limited data, we made an estimate.",
+          "options": [
+            "have",
+            "had",
+            "having",
+            "to have"
+          ],
+          "correct": 2,
+          "why": "In spite of takes a noun or an -ing form."
+        },
+        {
+          "prompt": "___ the evidence is limited, we should remain cautious.",
+          "options": [
+            "Despite",
+            "Even though",
+            "In spite of",
+            "Because of of"
+          ],
+          "correct": 1,
+          "why": "Even though introduces a complete clause and emphasises concession."
+        },
+        {
+          "prompt": "Choose the sentence with the same meaning: Although costs rose, profit increased.",
+          "options": [
+            "Because costs rose, profit increased.",
+            "Despite rising costs, profit increased.",
+            "Profit increased owing to rising costs.",
+            "Costs rose, therefore profit increased."
+          ],
+          "correct": 1,
+          "why": "Despite rising costs replaces a full subject–verb clause with an -ing phrase."
+        },
+        {
+          "prompt": "The model is simple. ___, it captures the main relationship.",
+          "options": [
+            "Despite",
+            "Nonetheless",
+            "Although",
+            "Whereas of"
+          ],
+          "correct": 1,
+          "why": "Nonetheless introduces an unexpected outcome in an independent sentence."
+        },
+        {
+          "prompt": "Which connector expresses comparison rather than concession? ",
+          "options": [
+            "Despite",
+            "Even though",
+            "Whereas",
+            "Nevertheless"
+          ],
+          "correct": 2,
+          "why": "Whereas compares contrasting situations."
+        }
+      ]
+    },
+    {
+      "id": "vocab-systems-01",
+      "category": "Vocabulary",
+      "title": "Systems & decision-making",
+      "level": "B2–C1",
+      "minutes": 12,
+      "created": "2026-12-13",
+      "lesson": "Learn words through collocations: allocate resources, identify a bottleneck, increase throughput, gather evidence, assess a trade-off. Read the definition and apply the term to a real problem. Distinguish capacity, the potential upper limit of output, from throughput, the actual rate of completed work.",
+      "examples": [
+        "The bottleneck limits total throughput.",
+        "The team allocated resources to the most urgent shipment.",
+        "We assessed the trade-off between speed and cost."
+      ],
+      "questions": [
+        {
+          "prompt": "Which term means the actual rate of completed work?",
+          "options": [
+            "Inventory",
+            "Throughput",
+            "Demand",
+            "Revenue"
+          ],
+          "correct": 1,
+          "why": "Throughput measures completed output per unit of time."
+        },
+        {
+          "prompt": "The slowest stage restricts the whole process. It is a ___.",
+          "options": [
+            "benchmark",
+            "forecast",
+            "bottleneck",
+            "surplus"
+          ],
+          "correct": 2,
+          "why": "A bottleneck limits the output of the entire system."
+        },
+        {
+          "prompt": "We must ___ more staff to the urgent task.",
+          "options": [
+            "allocate",
+            "emerge",
+            "possess",
+            "refute"
+          ],
+          "correct": 0,
+          "why": "Allocate resources or staff to a specific task."
+        },
+        {
+          "prompt": "Choosing faster delivery may raise costs. This is a ___.",
+          "options": [
+            "counterexample",
+            "trade-off",
+            "proof",
+            "workflow"
+          ],
+          "correct": 1,
+          "why": "A trade-off means sacrificing one benefit to gain another."
+        },
+        {
+          "prompt": "The data are not ___ to justify that conclusion.",
+          "options": [
+            "artificial",
+            "sufficient",
+            "dispersed of",
+            "validly"
+          ],
+          "correct": 1,
+          "why": "Sufficient to + verb means enough to achieve a particular purpose."
+        },
+        {
+          "prompt": "Which collocation is natural?",
+          "options": [
+            "make evidence",
+            "take evidence to prove",
+            "gather evidence",
+            "do an evidence"
+          ],
+          "correct": 2,
+          "why": "Gather evidence means collect information or facts that support or challenge a conclusion."
+        },
+        {
+          "prompt": "A team reorganises its sequence of tasks. It redesigns its ___.",
+          "options": [
+            "scarcity",
+            "workflow",
+            "price",
+            "counterexample"
+          ],
+          "correct": 1,
+          "why": "A workflow is an organised sequence of tasks."
+        },
+        {
+          "prompt": "New opportunities may ___ from better data.",
+          "options": [
+            "allocate",
+            "emerge",
+            "possess",
+            "coordinate of"
+          ],
+          "correct": 1,
+          "why": "Emerge from means become apparent or arise from a source."
+        },
+        {
+          "prompt": "The ability to process information and solve problems is ___.",
+          "options": [
+            "intelligence",
+            "inventory",
+            "concession",
+            "output"
+          ],
+          "correct": 0,
+          "why": "Intelligence is the ability to learn, reason and solve problems."
+        },
+        {
+          "prompt": "What distinguishes capacity from throughput?",
+          "options": [
+            "They are always identical.",
+            "Capacity is an upper ability; throughput is actual completed rate.",
+            "Throughput is always revenue.",
+            "Capacity is a written forecast only."
+          ],
+          "correct": 1,
+          "why": "Capacity is a potential processing limit; throughput is the actual completed rate."
+        }
+      ]
+    },
+    {
+      "id": "idioms-work-01",
+      "category": "Idioms",
+      "title": "Professional idioms & phrasal verbs",
+      "level": "B2–C1",
+      "minutes": 12,
+      "created": "2026-12-13",
+      "lesson": "Learn idioms through context. Get to the bottom of means discover the root cause; keep someone in the loop means provide relevant updates; think outside the box means consider unconventional ideas; rule out means eliminate a possibility; iron out means resolve minor problems. Use these naturally and sparingly in professional communication.",
+      "examples": [
+        "Let's get to the bottom of the delay.",
+        "Please keep me in the loop.",
+        "We need to rule out a data entry error."
+      ],
+      "questions": [
+        {
+          "prompt": "Get to the bottom of an issue means:",
+          "options": [
+            "Make it less visible",
+            "Discover its underlying cause",
+            "Stop communicating",
+            "Move it downward"
+          ],
+          "correct": 1,
+          "why": "This idiom means discovering the underlying cause of a problem."
+        },
+        {
+          "prompt": "Please keep me in the loop.",
+          "options": [
+            "Send me relevant updates.",
+            "Exclude me from meetings.",
+            "Keep me waiting.",
+            "Check my calculations."
+          ],
+          "correct": 0,
+          "why": "Keep someone in the loop means provide relevant updates."
+        },
+        {
+          "prompt": "Try an unconventional solution: ___.",
+          "options": [
+            "think outside the box",
+            "cut corners",
+            "miss the boat",
+            "go back on your word"
+          ],
+          "correct": 0,
+          "why": "Think outside the box means look beyond conventional constraints."
+        },
+        {
+          "prompt": "We eliminated a possible cause. We ___ it ___.",
+          "options": [
+            "put / off",
+            "ruled / out",
+            "took / over",
+            "broke / down"
+          ],
+          "correct": 1,
+          "why": "Rule out means eliminate a possibility."
+        },
+        {
+          "prompt": "We need to iron out a few details.",
+          "options": [
+            "Ignore the details.",
+            "Solve remaining minor problems.",
+            "Add new employees.",
+            "Cancel the project."
+          ],
+          "correct": 1,
+          "why": "Iron out means resolve minor disagreements or obstacles."
+        },
+        {
+          "prompt": "Cutting corners can cause quality problems. It means:",
+          "options": [
+            "Improve accuracy",
+            "Skip steps to save time or money",
+            "Explain carefully",
+            "Check every stage"
+          ],
+          "correct": 1,
+          "why": "Cut corners means skip necessary steps to save time or money."
+        },
+        {
+          "prompt": "The project is back on track.",
+          "options": [
+            "Progress has returned to plan.",
+            "The project is cancelled.",
+            "The project has no goal.",
+            "The team has changed offices."
+          ],
+          "correct": 0,
+          "why": "Back on track means return to planned progress."
+        },
+        {
+          "prompt": "When a team starts from scratch, it starts:",
+          "options": [
+            "with a completed plan",
+            "from the beginning",
+            "at the halfway point",
+            "without any communication"
+          ],
+          "correct": 1,
+          "why": "From scratch means starting from the beginning."
+        },
+        {
+          "prompt": "We need to weigh up the options.",
+          "options": [
+            "List random ideas",
+            "Compare advantages and disadvantages",
+            "Reject all choices",
+            "Measure their physical weight"
+          ],
+          "correct": 1,
+          "why": "Weigh up means evaluate the advantages and disadvantages of alternatives."
+        },
+        {
+          "prompt": "She brought up an important point during the meeting.",
+          "options": [
+            "She removed it.",
+            "She mentioned it.",
+            "She ignored it.",
+            "She postponed it."
+          ],
+          "correct": 1,
+          "why": "Bring up means mention or introduce a topic."
+        }
+      ]
+    },
+    {
+      "id": "proverbs-thinking-01",
+      "category": "Proverbs",
+      "title": "Proverbs as decision principles",
+      "level": "B2–C1",
+      "minutes": 10,
+      "created": "2026-12-13",
+      "lesson": "Interpret proverbs in context; they are not universal laws. Measure twice, cut once means verify before acting. Don't put all your eggs in one basket means diversify risk. A stitch in time saves nine means early action can prevent larger problems. Think in trade-offs: when does each principle apply, and when might it fail?",
+      "examples": [
+        "Measure twice, cut once: verify chassis numbers before issuing documents.",
+        "Don't put all your eggs in one basket: use more than one sourcing option."
+      ],
+      "questions": [
+        {
+          "prompt": "Measure twice, cut once suggests:",
+          "options": [
+            "Avoid all decisions",
+            "Verify before taking an irreversible action",
+            "Work twice as fast",
+            "Measure physical distance only"
+          ],
+          "correct": 1,
+          "why": "Verification before action reduces the likelihood of costly mistakes."
+        },
+        {
+          "prompt": "Don't put all your eggs in one basket means:",
+          "options": [
+            "Avoid diversification",
+            "Concentrate risk",
+            "Spread risk across alternatives",
+            "Buy fewer products"
+          ],
+          "correct": 2,
+          "why": "Spread risk rather than concentrating it in one source or option."
+        },
+        {
+          "prompt": "A stitch in time saves nine is about:",
+          "options": [
+            "Early intervention",
+            "Avoiding repairs",
+            "Waiting for more evidence forever",
+            "Measuring labour"
+          ],
+          "correct": 0,
+          "why": "Early intervention can prevent larger costs later."
+        },
+        {
+          "prompt": "Actions speak louder than words suggests:",
+          "options": [
+            "Promises are sufficient",
+            "Behaviour is stronger evidence than promises",
+            "Never communicate",
+            "Words have no value"
+          ],
+          "correct": 1,
+          "why": "Actual behaviour can provide stronger evidence than promises."
+        },
+        {
+          "prompt": "The devil is in the details warns us:",
+          "options": [
+            "Details never matter",
+            "Small details may hide important complications",
+            "All plans fail",
+            "Every decision is moral"
+          ],
+          "correct": 1,
+          "why": "Small details may contain significant risks or complications."
+        },
+        {
+          "prompt": "Necessity is the mother of invention means:",
+          "options": [
+            "Constraints can motivate innovative solutions",
+            "Innovation is impossible",
+            "All needs are identical",
+            "Never change a process"
+          ],
+          "correct": 0,
+          "why": "Needs and constraints can motivate innovative solutions."
+        },
+        {
+          "prompt": "Two heads are better than one implies:",
+          "options": [
+            "Avoid collaboration",
+            "Different perspectives may improve problem-solving",
+            "Everyone must agree",
+            "Think less"
+          ],
+          "correct": 1,
+          "why": "Different perspectives can improve problem-solving."
+        },
+        {
+          "prompt": "Look before you leap advises:",
+          "options": [
+            "Act without information",
+            "Assess consequences before acting",
+            "Always delay decisions",
+            "Follow everyone else"
+          ],
+          "correct": 1,
+          "why": "Consider possible consequences before acting."
+        },
+        {
+          "prompt": "Don't count your chickens before they hatch cautions against:",
+          "options": [
+            "Planning",
+            "Treating uncertain future results as certain",
+            "Collecting data",
+            "Measuring performance"
+          ],
+          "correct": 1,
+          "why": "Do not treat an uncertain future outcome as already achieved."
+        },
+        {
+          "prompt": "What is the critical way to use a proverb?",
+          "options": [
+            "Treat it as a universal law.",
+            "Ignore context.",
+            "Check the assumptions and where it may fail.",
+            "Repeat it without explanation."
+          ],
+          "correct": 2,
+          "why": "A proverb is a heuristic; assess its assumptions, context and exceptions."
+        }
+      ]
+    },
+    {
+      "id": "academy-cause-effect-01",
+      "category": "Grammar",
+      "title": "Cause, effect & inference",
+      "level": "B2–C1",
+      "minutes": 12,
+      "lesson": "Because / since + a complete clause introduces a reason. Because of / due to + a noun phrase expresses the same relationship. Therefore / consequently links a result to a preceding proposition. As a result of + noun phrase identifies a cause; as a result introduces an independent consequence. A causal connector does not establish that causation is proven: distinguish linguistic relationships from scientific evidence.",
+      "examples": [
+        "Because capacity was limited, shipments were delayed.",
+        "Shipments were delayed because of limited capacity.",
+        "Capacity was limited; consequently, shipments were delayed.",
+        "As a result of the process redesign, lead time fell."
+      ],
+      "questions": [
+        {
+          "prompt": "The shipment was delayed ___ a missing document.",
+          "options": [
+            "because",
+            "therefore",
+            "because of",
+            "since"
+          ],
+          "correct": 2,
+          "why": "Because of takes a noun phrase, here a missing document."
+        },
+        {
+          "prompt": "___ the route was blocked, the truck took another road.",
+          "options": [
+            "Due to",
+            "Because",
+            "Therefore",
+            "Because of"
+          ],
+          "correct": 1,
+          "why": "Because introduces a complete subject–verb clause."
+        },
+        {
+          "prompt": "Capacity was limited; ___, some orders were postponed.",
+          "options": [
+            "consequently",
+            "because of",
+            "due to",
+            "despite"
+          ],
+          "correct": 0,
+          "why": "Consequently expresses a result linking two independent propositions."
+        },
+        {
+          "prompt": "Which is correct?",
+          "options": [
+            "Due to the vessel was late, we waited.",
+            "Because of the vessel was late, we waited.",
+            "Because the vessel was late, we waited.",
+            "Therefore the vessel late, we waited."
+          ],
+          "correct": 2,
+          "why": "Because is followed by a subject and verb."
+        },
+        {
+          "prompt": "The delay was ___ bad weather.",
+          "options": [
+            "due to",
+            "because it",
+            "therefore",
+            "although"
+          ],
+          "correct": 0,
+          "why": "Due to takes a noun phrase, here bad weather."
+        },
+        {
+          "prompt": "___ the new system, errors declined.",
+          "options": [
+            "As a result of",
+            "As a result",
+            "Therefore",
+            "Because"
+          ],
+          "correct": 0,
+          "why": "As a result of takes a noun phrase identifying the cause."
+        },
+        {
+          "prompt": "The model omitted a variable. ___, its predictions were less accurate.",
+          "options": [
+            "Because of",
+            "Due to",
+            "As a result",
+            "Despite of"
+          ],
+          "correct": 2,
+          "why": "As a result is an independent transition introducing a consequence."
+        },
+        {
+          "prompt": "Which example states a reason, not a consequence?",
+          "options": [
+            "Therefore output fell.",
+            "Consequently output fell.",
+            "Since demand declined, output fell.",
+            "As a result, output fell."
+          ],
+          "correct": 2,
+          "why": "Since introduces a reason rather than a time relationship here."
+        },
+        {
+          "prompt": "Replace because with a noun-based phrase: Because demand declined, production fell.",
+          "options": [
+            "Because of declining demand, production fell.",
+            "Because of demand declined, production fell.",
+            "Therefore demand declined, production fell.",
+            "Although production fell, demand declined."
+          ],
+          "correct": 0,
+          "why": "Declining demand is a noun phrase that can follow because of."
+        },
+        {
+          "prompt": "A report says: Costs fell after automation. Therefore automation caused the reduction. What should you check?",
+          "options": [
+            "No evidence is needed.",
+            "Whether other factors could explain the reduction.",
+            "Only the grammar of therefore.",
+            "Whether the report uses a long sentence."
+          ],
+          "correct": 1,
+          "why": "A logical connector does not establish causation on its own. Investigate alternative explanations."
+        }
+      ],
+      "created": "2026-12-13"
+    }
+  ]
+}

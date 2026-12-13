@@ -1,0 +1,302 @@
+{
+  "artificial": {
+    "part": "adjective",
+    "en": "Made or produced by people rather than occurring naturally.",
+    "tr": "Doğal yollarla oluşmamış, insan tarafından üretilmiş ya da tasarlanmış bir şeyi anlatır.",
+    "examples": [
+      "Artificial lighting makes the warehouse easier to inspect.",
+      "Artificial intelligence can help classify shipment documents."
+    ],
+    "usage": "artificial + noun; artificial intelligence, artificial light"
+  },
+  "intelligence": {
+    "part": "noun",
+    "en": "The ability to learn, understand information, reason and solve problems.",
+    "tr": "Bilgiyi öğrenme, kavrama, ilişkiler kurma ve yeni problemleri çözme kapasitesini ifade eder.",
+    "examples": [
+      "Intelligence involves adapting to unfamiliar situations.",
+      "Artificial intelligence can support decision-making."
+    ],
+    "usage": "intelligence is usually uncountable; artificial intelligence, business intelligence"
+  },
+  "artificial intelligence": {
+    "part": "noun phrase",
+    "en": "Computer systems designed to perform tasks that usually require human intelligence.",
+    "tr": "Öğrenme, tahmin, dil kullanımı ve karar desteği gibi normalde insan bilişi gerektiren görevleri yerine getirmek üzere tasarlanmış bilgisayar sistemleri.",
+    "examples": [
+      "Artificial intelligence can identify unusual patterns in shipment data.",
+      "Artificial intelligence does not automatically improve every business process."
+    ],
+    "usage": "AI; artificial intelligence system; apply AI to a task"
+  },
+  "buy": {
+    "part": "verb",
+    "en": "To obtain a product or service in exchange for money.",
+    "tr": "Bir ürün veya hizmet karşılığında para vererek onun sahibi olmak veya ondan yararlanma hakkını elde etmek; örneğin mağazada bir ürünü seçip ücretini ödemek.",
+    "examples": [
+      "I need to buy a new laptop for work.",
+      "The company buys materials from local suppliers."
+    ],
+    "usage": "buy – bought – bought; buy something from someone"
+  },
+  "throughput": {
+    "part": "noun",
+    "en": "The amount of work, goods or information a system completes within a given period.",
+    "tr": "Bir sistemin belli bir süre içinde başarıyla tamamladığı iş veya ürettiği çıktı miktarı; sistemin hızını ölçer.",
+    "examples": [
+      "Improving the bottleneck increases throughput.",
+      "The terminal handles a throughput of 60 vehicles per day."
+    ],
+    "usage": "increase throughput; throughput rate; distinguish from capacity"
+  },
+  "productivity": {
+    "part": "noun",
+    "en": "The amount of useful output produced relative to the resources used.",
+    "tr": "Harcanan iş gücü, zaman veya sermayeye kıyasla elde edilen faydalı çıktı miktarıdır.",
+    "examples": [
+      "Productivity rose after staff redesigned the process.",
+      "Higher productivity does not always mean higher total output."
+    ],
+    "usage": "labour productivity; improve productivity"
+  },
+  "bottleneck": {
+    "part": "noun",
+    "en": "A part of a process whose limited capacity restricts the output of the whole system.",
+    "tr": "Kapasitesi yetersiz olduğu için bir sürecin tamamının akışını sınırlayan adım veya kaynaktır.",
+    "examples": [
+      "Customs clearance is the bottleneck in this process.",
+      "Removing one bottleneck may reveal another."
+    ],
+    "usage": "identify a bottleneck; eliminate a bottleneck"
+  },
+  "complementary assets": {
+    "part": "noun phrase",
+    "en": "Resources or capabilities that help another investment or technology create value.",
+    "tr": "Bir teknoloji veya yatırımın değer üretmesini sağlayan destekleyici kaynaklar ve yetkinliklerdir.",
+    "examples": [
+      "AI requires complementary assets such as reliable data.",
+      "Staff training is a complementary asset."
+    ],
+    "usage": "complementary assets; complementary investments"
+  },
+  "resource allocation": {
+    "part": "noun phrase",
+    "en": "The process of deciding how available resources should be distributed among competing needs.",
+    "tr": "Sınırlı zaman, para, insan gücü veya ekipmanın farklı ihtiyaçlar arasında nasıl paylaştırılacağına karar verme sürecidir.",
+    "examples": [
+      "Resource allocation affects delivery performance.",
+      "Better resource allocation can reduce delays."
+    ],
+    "usage": "efficient resource allocation; allocate resources"
+  },
+  "dispersed knowledge": {
+    "part": "noun phrase",
+    "en": "Information held separately by different people rather than by one central decision-maker.",
+    "tr": "Tek bir merkezde toplanmayan, farklı kişilerin yerel deneyim ve koşullarına dağılmış bilgiler.",
+    "examples": [
+      "The supply chain contains dispersed knowledge.",
+      "Managers must account for dispersed knowledge."
+    ],
+    "usage": "dispersed knowledge; local knowledge"
+  },
+  "scarcity": {
+    "part": "noun",
+    "en": "A situation in which available resources are insufficient to satisfy every possible need.",
+    "tr": "Kaynakların bütün ihtiyaçları karşılamaya yetmediği ve dolayısıyla seçim yapılmasını gerektirdiği durumdur.",
+    "examples": [
+      "Scarcity forces firms to make trade-offs.",
+      "Water scarcity affects production in some regions."
+    ],
+    "usage": "resource scarcity; scarcity of time"
+  },
+  "allocate": {
+    "part": "verb",
+    "en": "To assign or distribute something for a particular purpose.",
+    "tr": "Bir kaynağı belirli bir amaç, kişi veya faaliyet için ayırmak ve tahsis etmek.",
+    "examples": [
+      "We need to allocate capacity efficiently.",
+      "The company allocates more resources to urgent shipments."
+    ],
+    "usage": "allocate something to/for a purpose"
+  },
+  "refutation": {
+    "part": "noun",
+    "en": "The act of showing that a claim or argument is false or unsupported.",
+    "tr": "Bir iddia veya argümanın yanlış olduğunu ya da kanıtlarla desteklenmediğini ortaya koyma eylemidir.",
+    "examples": [
+      "A hypothesis must allow for refutation.",
+      "The experiment produced a possible refutation of the claim."
+    ],
+    "usage": "refutation of a claim; refute a hypothesis"
+  },
+  "counterexample": {
+    "part": "noun",
+    "en": "An example that shows that a general statement cannot be true in every case.",
+    "tr": "Genel bir kuralın her durumda geçerli olmadığını gösteren somut bir karşı örnektir.",
+    "examples": [
+      "One counterexample can challenge a universal claim.",
+      "We looked for a counterexample to the proposed rule."
+    ],
+    "usage": "provide a counterexample; counterexample to"
+  },
+  "scrutinise": {
+    "part": "verb",
+    "en": "To examine something very carefully in order to check details, accuracy or weaknesses.",
+    "tr": "Ayrıntıları, doğruluğu veya zayıf noktaları görmek için bir şeyi dikkatle ve eleştirel biçimde incelemektir.",
+    "examples": [
+      "We should scrutinise the evidence before changing the process.",
+      "Auditors scrutinise the financial records."
+    ],
+    "usage": "scrutinise evidence; scrutinize is the US spelling"
+  },
+  "evidence": {
+    "part": "noun",
+    "en": "Facts, information or observations used to support or challenge a conclusion.",
+    "tr": "Bir sonuca, iddiaya veya hipoteze destek veren ya da onu sorgulatan olgular ve gözlemlerdir.",
+    "examples": [
+      "The evidence does not support the initial hypothesis.",
+      "We need further evidence before making a decision."
+    ],
+    "usage": "uncountable; a piece of evidence; evidence for/against"
+  },
+  "hypothesis": {
+    "part": "noun",
+    "en": "A proposed explanation that can be examined or tested.",
+    "tr": "Gözlem veya deney yoluyla sınanabilecek geçici açıklama ya da önermedir.",
+    "examples": [
+      "We tested the hypothesis using historical data.",
+      "The hypothesis predicts shorter lead times."
+    ],
+    "usage": "plural hypotheses; test a hypothesis"
+  },
+  "emerge": {
+    "part": "verb",
+    "en": "To become visible, known or apparent after being hidden or developing.",
+    "tr": "Daha önce görünür olmayan bir durumun, sonucun veya bilginin ortaya çıkmasıdır.",
+    "examples": [
+      "New patterns emerge when we analyse the data.",
+      "Benefits may emerge gradually."
+    ],
+    "usage": "emerge from; a problem emerges"
+  },
+  "overall": {
+    "part": "adjective / adverb",
+    "en": "Considering or affecting all parts of something as a whole.",
+    "tr": "Bir şeyin yalnızca bir parçasını değil, tamamını dikkate almayı ifade eder.",
+    "examples": [
+      "Overall performance improved this quarter.",
+      "The overall cost includes transport and storage."
+    ],
+    "usage": "overall performance; overall, the results were positive"
+  },
+  "workflow": {
+    "part": "noun",
+    "en": "A sequence of tasks organised to complete a process.",
+    "tr": "Bir işin tamamlanması için birbirini izleyen ve birbirine bağlı görevlerin düzenlenmiş akışıdır.",
+    "examples": [
+      "We redesigned the export workflow.",
+      "The workflow includes document checks."
+    ],
+    "usage": "redesign a workflow; automate workflows"
+  },
+  "sufficient": {
+    "part": "adjective",
+    "en": "Enough for a particular purpose or need.",
+    "tr": "Belirli bir amaca ulaşmak veya ihtiyacı karşılamak için gereken düzeyde yeterli olan şeyi anlatır.",
+    "examples": [
+      "The evidence is not sufficient to prove causation.",
+      "We have sufficient capacity for today's shipments."
+    ],
+    "usage": "sufficient for; sufficient to do"
+  },
+  "conclusively": {
+    "part": "adverb",
+    "en": "In a way that settles a question with convincing and decisive evidence.",
+    "tr": "Bir soruyu kesin biçimde çözecek ve makul şüpheyi ortadan kaldıracak kanıtlarla sonuçlandırma biçimidir.",
+    "examples": [
+      "The survey cannot conclusively establish causation.",
+      "The experiment conclusively ruled out one explanation."
+    ],
+    "usage": "conclusively prove; conclusively demonstrate"
+  },
+  "possess": {
+    "part": "verb",
+    "en": "To have or own something, including knowledge or an ability.",
+    "tr": "Bir nesneye, özelliğe, yeteneğe veya bilgiye sahip olmayı ifade eder.",
+    "examples": [
+      "No planner can possess all local knowledge.",
+      "The team possesses strong analytical skills."
+    ],
+    "usage": "possess knowledge; possess a skill"
+  },
+  "coordinate": {
+    "part": "verb",
+    "en": "To organise different people or activities so that they work together effectively.",
+    "tr": "Birden fazla kişinin veya faaliyetin uyumlu biçimde çalışmasını sağlamak üzere düzenlenmesi ve eşgüdüm kurulmasıdır.",
+    "examples": [
+      "We coordinate shipments with the carrier.",
+      "Prices help coordinate decisions."
+    ],
+    "usage": "coordinate with someone; coordinate activities"
+  },
+  "claim": {
+    "part": "noun / verb",
+    "en": "A statement that something is true, often before it has been fully proved.",
+    "tr": "Doğruluğu henüz kesin biçimde gösterilmemiş olabilen bir iddiayı ifade eder; fiil olarak bir şeyin doğru olduğunu ileri sürmektir.",
+    "examples": [
+      "The claim requires stronger evidence.",
+      "The report claims that productivity increased."
+    ],
+    "usage": "make a claim; claim that"
+  },
+  "valid": {
+    "part": "adjective",
+    "en": "Reasonable, sound or acceptable according to the relevant rules or evidence.",
+    "tr": "İlgili kurallar, mantık veya kanıtlar bakımından geçerli ve kabul edilebilir olan şeyi anlatır.",
+    "examples": [
+      "The counterexample is valid only under these conditions.",
+      "Please check whether the document is still valid."
+    ],
+    "usage": "valid argument; valid reason; valid until"
+  },
+  "trade-off": {
+    "part": "noun",
+    "en": "A situation in which gaining one benefit means accepting a disadvantage elsewhere.",
+    "tr": "Bir hedefte kazanım sağlamak için başka bir hedeften ödün verilmesi gereken denge durumudur.",
+    "examples": [
+      "There is a trade-off between cost and delivery speed.",
+      "We must evaluate the trade-off carefully."
+    ],
+    "usage": "a trade-off between A and B"
+  },
+  "without": {
+    "part": "preposition",
+    "en": "Used to indicate that something is absent or that an action happens without another thing being done.",
+    "tr": "Bir şeyin yokluğunu ya da bir eylemin başka bir eylem gerçekleşmeden yapıldığını belirtir.",
+    "examples": [
+      "We cannot ship the bus without approval.",
+      "They improved throughput without increasing costs."
+    ],
+    "usage": "without + noun / verb-ing"
+  },
+  "increasing": {
+    "part": "verb · present participle",
+    "en": "Increasing means making something larger in amount, degree or level, or becoming larger in those respects.",
+    "tr": "Artırmak, artmak. Bir düzeyin veya miktarın yükselmesi.",
+    "examples": [
+      "Automation can improve individual tasks without immediately increasing overall productivity.",
+      "Demand is increasing this month."
+    ],
+    "usage": "increase output; increasing demand; without + verb-ing."
+  },
+  "increase": {
+    "part": "verb",
+    "en": "To increase means to become larger or to make something larger in amount, level or degree.",
+    "tr": "Artırmak, artmak. Bir düzeyin veya miktarın yükselmesi.",
+    "examples": [
+      "Automation can improve individual tasks without immediately increasing overall productivity.",
+      "Demand is increasing this month."
+    ],
+    "usage": "increase output; increasing demand; without + verb-ing."
+  }
+}

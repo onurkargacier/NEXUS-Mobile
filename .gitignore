@@ -1,0 +1,5 @@
+native-build/
+node_modules/
+*.ipa
+*.apk
+.DS_Store

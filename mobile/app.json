@@ -1,0 +1,1 @@
+{"expo":{"name":"NEXUS","slug":"nexus-mobile","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light","icon":"./assets/icon.png","ios":{"bundleIdentifier":"com.onur.nexus.learning","supportsTablet":true},"android":{"package":"com.onur.nexus.learning","adaptiveIcon":{"foregroundImage":"./assets/icon.png","backgroundColor":"#173a33"}}}}
